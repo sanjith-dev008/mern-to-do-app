@@ -26,6 +26,11 @@ PORT=8000
 JWT_SECRET=a random secret key eg. thisisasecretkey
 ```
 
+## UI Module
+
+- Responsive Design
+- Material UI
+
 # Features
 
 - User Registration and Login
