@@ -22,6 +22,17 @@ GMAIL_PASSWORD=password created inside 'App Password' section under google accou
 PORT=8000
 JWT_SECRET=a random secret key eg. thisisasecretkey
 ```
+
+# Features
+
+- User Registration and Login
+- JWT Authentication
+- Create, Edit and Delete Tasks
+- Mark Tasks as Completed
+- Responsive User Interface
+- MongoDB Database Integration
+
+
 # Run the App
 Go to ```backend``` and ```frontend``` directory and start the server
 ```
