@@ -1,3 +1,6 @@
+# MERN Todo App
+A Todo app made using MERN stack with features like user login, saving task to database, sending email to user once task is added successfully, forgot password and more 
+
 # Installation
 Run the following command to clone the repository
 ```
